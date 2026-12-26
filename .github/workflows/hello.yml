@@ -12,3 +12,12 @@ jobs:
 
       - name: Display current date
         run: date
+
+      - name: Display current directory
+        run: pwd
+
+      - name: Check Python version
+        run: python3 --version
+
+      - name: Check disk usage
+        run: df -h
