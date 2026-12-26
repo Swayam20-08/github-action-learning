@@ -1,7 +1,11 @@
 name: First workflow
 
-on: push
-
+on:
+  push:
+    branches:
+      - main
+  workflow_dispatch:
+  
 jobs:
   hello-job:
     runs-on: ubuntu-latest
@@ -21,3 +25,5 @@ jobs:
 
       - name: Check disk usage
         run: df -h
+
+      
