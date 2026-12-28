@@ -1,0 +1,19 @@
+
+name: Simple CD Pipeline
+
+on:
+  workflow_dispatch:
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Start deployment
+        run: echo "Starting deployment..."
+
+      - name: Deploy application
+        run: echo "Deploying application to staging..."
+
+      - name: Deployment completed
+        run: echo "Application deployed successfully!"
