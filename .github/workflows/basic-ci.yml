@@ -17,11 +17,15 @@ jobs:
       - name: Checkout repository
         uses: actions/checkout@v4
 
-      - name: Build application
-        run: echo "Building application..."
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 24
 
-      - name: Run tests
-        run: echo "Running automated tests..."
+      - name: Install dependencies
+        run: npm ci
+        working-directory: nodejs-ci-practice
 
-      - name: CI completed
-        run: echo "CI pipeline completed successfully!"
+      - name: Run automated tests
+        run: npm test
+        working-directory: nodejs-ci-practice
